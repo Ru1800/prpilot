@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pem
+.env
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+.vercel/
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+
+# Alembic
+backend/migrations/versions/*.py
